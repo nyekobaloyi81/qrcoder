@@ -21,6 +21,6 @@ def generate_qr_code(data, file_name):
 
 if __name__ == "__main__":
     data = input("Enter text or URL to generate QR code: ").strip()
-    file_name = input("Enter the file name to save the QR code (e.g., qr_code.png): ")
+    file_name = input("Enter the file name to save the QR code (e.g., name.png): ")
 
     generate_qr_code(data, file_name)
